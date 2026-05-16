@@ -1,0 +1,13 @@
+<%- include ('templates/header') %>
+
+  <% servicios.forEach(servicio => {  %>
+    <ul>
+      <li>
+        <%= servicio.id %>
+        <%= servicio.nombre %>
+        <p><%= servicio.descripcion %></p>
+      </li>
+    </ul>
+  <% }) %>
+
+<%- include ('templates/footer') %>

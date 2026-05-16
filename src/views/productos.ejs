@@ -1,0 +1,26 @@
+<%- include ('templates/header') %>
+
+<main>
+
+  <h1 class="tituloProductos"><%= titulo %></h1>
+  <section>
+  <% productos.forEach(producto=> { %>
+  <div class="cajaProducto">
+      
+        <div class="contenedorFoto">
+          <img src="<%= producto.image %>" alt="<%= producto.title %>">
+        </div>
+        <div class="infoProducto">
+          <h3><%= producto.title %></h3>
+          <p class="precio">$<%= producto.price %></p>
+          <p class="descripcionCorta"><%= producto.description %></p>
+        </div>
+      
+  </div>
+  <% }) %>
+
+  </section>
+
+</main>
+
+<%- include ('templates/footer') %>
